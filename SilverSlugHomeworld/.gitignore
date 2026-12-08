@@ -1,0 +1,8 @@
+# Disposable Blender backups and visual-review intermediates.
+*.blend[0-9]
+*.blend[0-9][0-9]
+*.log
+renders/*_preview.png
+renders/Eevee_test.png
+checks/preview_receipt.json
+tmp/

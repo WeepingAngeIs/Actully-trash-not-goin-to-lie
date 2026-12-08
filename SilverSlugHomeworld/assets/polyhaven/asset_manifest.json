@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "verified_at_utc": "2026-12-08T16:58:16.199236+00:00",
+  "license_url": "https://polyhaven.com/license",
+  "license_identifier": "CC0-1.0",
+  "cc0_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "assets": [
+    {
+      "id": "mud_forest",
+      "status": "downloaded; integration managed by scene build",
+      "source_page": "https://polyhaven.com/a/mud_forest",
+      "authors": [
+        "eye-candy.xyz"
+      ],
+      "source_width_m": 2.3,
+      "manifest_url": "https://api.polyhaven.com/files/mud_forest",
+      "resolution": "1K"
+    },
+    {
+      "id": "single_root",
+      "status": "downloaded; integration managed by scene build",
+      "source_page": "https://polyhaven.com/a/single_root",
+      "authors": [
+        "Jenelle van Heerden"
+      ],
+      "source_width_m": 1.8,
+      "manifest_url": "https://api.polyhaven.com/files/single_root",
+      "resolution": "1K",
+      "format": "glTF 2.0",
+      "triangle_count": 61027
+    },
+    {
+      "id": "island_tree_03",
+      "status": "reviewed only; no mesh, textures or preview images included",
+      "source_page": "https://polyhaven.com/a/island_tree_03",
+      "authors": [
+        "Rico Cilliers (cleanup, processing)",
+        "Rob Tuytel (scanning, processing)"
+      ],
+      "source_width_m": 8.5,
+      "reason": "Original giant arch tree better fits room-sized shelter; published full tree is approximately 5 million triangles."
+    }
+  ],
+  "files": [
+    {
+      "path": "mud_forest_diff_1k.jpg",
+      "asset": "mud_forest",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/mud_forest/mud_forest_diff_1k.jpg",
+      "size_bytes": 952076,
+      "sha256": "6b874ef298dd06671624032311e0dd1456251a92e396883852bf5ec75cd099eb",
+      "md5": "d3ea8fc962bbf54d66fc5723cd0096c1",
+      "source_manifest_size_bytes": 952076,
+      "source_manifest_md5": "d3ea8fc962bbf54d66fc5723cd0096c1",
+      "source_match": true,
+      "license": "CC0-1.0",
+      "decoded_pixels": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "path": "mud_forest_rough_1k.jpg",
+      "asset": "mud_forest",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/mud_forest/mud_forest_rough_1k.jpg",
+      "size_bytes": 251645,
+      "sha256": "311356ce27ac527a429184145a5939c015b6f1671886e6f6370591cb03331861",
+      "md5": "7e8295bca2f2e7fe13c09b9ab0d6f67d",
+      "source_manifest_size_bytes": 251645,
+      "source_manifest_md5": "7e8295bca2f2e7fe13c09b9ab0d6f67d",
+      "source_match": true,
+      "license": "CC0-1.0",
+      "decoded_pixels": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "path": "mud_forest_nor_gl_1k.jpg",
+      "asset": "mud_forest",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/mud_forest/mud_forest_nor_gl_1k.jpg",
+      "size_bytes": 1480930,
+      "sha256": "7ccce706a05d804ecf961c4c6be2ab5f496e717e05b13bd87fa086c9e082c3cf",
+      "md5": "6e2f0d15fdf402ca5221f63d0bfbeb60",
+      "source_manifest_size_bytes": 1480930,
+      "source_manifest_md5": "6e2f0d15fdf402ca5221f63d0bfbeb60",
+      "source_match": true,
+      "license": "CC0-1.0",
+      "decoded_pixels": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "path": "single_root_1k.gltf",
+      "asset": "single_root",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/single_root/single_root_1k.gltf",
+      "size_bytes": 3023,
+      "sha256": "b88d0e4b06f710a70af3adb8dd72dea106d3b90f4d093b3e94a09c781745d92c",
+      "md5": "d813d8168927654debab4864c728116b",
+      "source_manifest_size_bytes": 3023,
+      "source_manifest_md5": "d813d8168927654debab4864c728116b",
+      "source_match": true,
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "textures/single_root_diff_1k.jpg",
+      "asset": "single_root",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/single_root/single_root_diff_1k.jpg",
+      "size_bytes": 542448,
+      "sha256": "c53c68f142215139a5784c8fa080183e3e9ae8ae2f9181b3d477fd1edd3a48b5",
+      "md5": "f7a74c8a20dced72dfaa2c27f262ed14",
+      "source_manifest_size_bytes": 542448,
+      "source_manifest_md5": "f7a74c8a20dced72dfaa2c27f262ed14",
+      "source_match": true,
+      "license": "CC0-1.0",
+      "decoded_pixels": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "path": "textures/single_root_arm_1k.jpg",
+      "asset": "single_root",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/single_root/single_root_arm_1k.jpg",
+      "size_bytes": 551456,
+      "sha256": "51dd1b1e84607e80120970533352b97075d0ff6a29ed1e2e1261a20c36b93ab7",
+      "md5": "35e1c6dc5b56cfe44f26bc9d76e856f1",
+      "source_manifest_size_bytes": 551456,
+      "source_manifest_md5": "35e1c6dc5b56cfe44f26bc9d76e856f1",
+      "source_match": true,
+      "license": "CC0-1.0",
+      "decoded_pixels": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "path": "single_root.bin",
+      "asset": "single_root",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/single_root/single_root.bin",
+      "size_bytes": 1911860,
+      "sha256": "6e047b1b10b91b2e6f08fea2daad834e0c34c0f59145a39ce71b029bce11fa69",
+      "md5": "5cb69fd5dec4a50da4166251dab34b28",
+      "source_manifest_size_bytes": 1911860,
+      "source_manifest_md5": "5cb69fd5dec4a50da4166251dab34b28",
+      "source_match": true,
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "textures/single_root_nor_gl_1k.jpg",
+      "asset": "single_root",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/single_root/single_root_nor_gl_1k.jpg",
+      "size_bytes": 836549,
+      "sha256": "508fb34ec0c000cf4feeeb2ce9c0373ec57de5608c2f7058543c3f1ffc0ab6da",
+      "md5": "6d0d963e66891d76c7c81832fc80bdd9",
+      "source_manifest_size_bytes": 836549,
+      "source_manifest_md5": "6d0d963e66891d76c7c81832fc80bdd9",
+      "source_match": true,
+      "license": "CC0-1.0",
+      "decoded_pixels": [
+        1024,
+        1024
+      ]
+    }
+  ],
+  "checks_run": [
+    "All eight asset payload files match official API size and MD5",
+    "SHA-256 computed for every asset payload",
+    "All six JPEG textures decoded and verified using Pillow",
+    "glTF JSON parsed; external buffer byte count and all image paths checked",
+    "Imported geometry triangle count calculated from glTF index accessor counts"
+  ],
+  "total_payload_bytes": 6529987,
+  "single_root_gltf_triangle_count": 61027,
+  "limitations": [
+    "Geometry import, render and scene packing are validated by the parent scene build; this acquisition check does not claim those tests.",
+    "No runtime performance or VRChat compatibility check performed here."
+  ]
+}
