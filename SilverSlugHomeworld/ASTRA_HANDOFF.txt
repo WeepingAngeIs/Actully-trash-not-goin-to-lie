@@ -1,0 +1,44 @@
+SILVER SLUG HOMEWORLD — ASTRA HANDOFF / v001
+
+Exact scene and render commit: bf10c77e2057c77e2bbccf8d3842d6ff12834711
+https://github.com/WeepingAngeIs/Actully-trash-not-goin-to-lie/commit/bf10c77e2057c77e2bbccf8d3842d6ff12834711
+Branch: codex/nova-vrchat-avatar-20261203
+All work: SilverSlugHomeworld/
+Open: SilverSlugHomeworld_Blockout_v001.blend (Blender 4.3.2+).
+This handoff is added in a following documentation commit; scene/render bytes
+remain exactly those pinned above.
+
+DESIGN AND SCALE
+Followed the viewed Extra Slimy Nest and Rainy Morning references: lagoon
+left, root shelter right, shoreline approach, three leaf beds and heavy cool
+silver slime. References are not embedded. No warm lights or technology.
+1 Blender unit = 1 meter. Crown top: 46.791 m above nominal water.
+Full hero: 71.006 x 46.379 m in plan, 47.602 m root-bottom to crown.
+Nest layout target: about 14 x 12 m; sleeping leaves: 4.4 x 3.0 m each.
+All major geometry is native editable mesh/curve; centerlines are retained.
+
+CONTROLS
+Select WORLD_CONTROLS in 00_README_AND_CONTROLS.
+Lighting_On = 0/1 switches all five lamps AND World illumination.
+Rain_On = 0/1 switches static rain and ripples; 09_MIST is independent.
+
+CHECKS ACTUALLY RUN
+- Blender build and fresh read-only reopen; six packed images, no linked files.
+- Lamp/World off-on evaluation; eye camera measured 1.65 m above actual floor.
+- 2,079 static samples across three 2 m wide x 2 m tall corridors: no gaps,
+  submerged floor, obstructions or solid trunk/root body intersections.
+  Minimum overhead: shore 8.685 m; lagoon 4.090 m; jungle 5.699 m.
+  Low ground slime is intentional walking surface; overhead slime was checked.
+- Two direct 1600 x 1000 Cycles CPU renders, 128 samples, no paint-over.
+- CC0 asset bytes checked against official metadata; licenses/checksums recorded.
+- All 103 pre-existing repository entries preserve their original Git hashes.
+
+SCENE SHA-256
+383f23e88a5a74f25e9c228e5f8cc26d7511f18aa9dfa409d479df55a0b6f40d
+
+NEXT / LIMITS
+Refine root junctions, foliage density and organic slime breakup while keeping
+the three clear routes. Rain is static blockout geometry. No Unity import,
+game collision/navigation, LOD/baking or device-performance tests were run.
+Nova's Blender/Unity files and main remain outside this work. No VRChat upload
+or merge. Detailed evidence is in checks/; sources are in assets/polyhaven/.
