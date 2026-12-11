@@ -1,0 +1,32 @@
+# Blender regeneration and local scratch
+*.blend[0-9]
+*.blend[0-9][0-9]
+__pycache__/
+*.py[cod]
+*.log
+*.fbm/
+
+# Unity generated state
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+.vs/
+*.csproj
+*.sln
+*.suo
+*.user
+*.unitypackage
+
+# Restore the licensed SDK through VPM; only the official resolver is included.
+Unity/NovaAvatar/Packages/com.vrchat.*/
+!Unity/NovaAvatar/Packages/com.vrchat.core.vpm-resolver/
+!Unity/NovaAvatar/Packages/com.vrchat.core.vpm-resolver/**
+
+# Reports created on the user's machine after first import
+Unity/NovaAvatar/Validation/

@@ -1,0 +1,11 @@
+{
+  "authorized_branch": "codex/nova-vrchat-avatar-20261203",
+  "base_commit": "41e9cfffa1c144b4a535052da81c9a513f6c9498",
+  "observed_main_commit": "f31d2dcd39cc6709d7a1c3c922fa904c98f33e93",
+  "original_tree_entries": 103,
+  "original_entries_identical_in_staged_tree": 103,
+  "changes_outside_SilverSlugHomeworld": [],
+  "all_original_Nova_Blender_Unity_and_root_files_preserved": true,
+  "method": "Compared every original Git path, mode and blob SHA to the staged tree; all new entries restricted to SilverSlugHomeworld/. GitHub publication builds on this same base tree.",
+  "new_path_count_before_this_receipt": 23
+}

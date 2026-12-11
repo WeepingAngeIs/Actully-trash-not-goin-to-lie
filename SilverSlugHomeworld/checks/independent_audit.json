@@ -1,0 +1,1786 @@
+{
+  "file": "SilverSlugHomeworld_Blockout_v001.blend",
+  "sha256": "383f23e88a5a74f25e9c228e5f8cc26d7511f18aa9dfa409d479df55a0b6f40d",
+  "blender": "4.3.2",
+  "method": "Read-only reopen; evaluated static geometry and drivers; no render or .blend save.",
+  "limitations": [
+    "Sampled rays are not continuous capsule collision or navmesh validation.",
+    "Vegetation and overhead/decorative slime are treated as physical obstacles for conservative blockout clearance.",
+    "Low ground-flow and pooled-toe slime objects are explicitly included as intentional wet walking surfacing.",
+    "Floor checks use nest-floor/path geometry plus low slime surfacing, not water as a walkable floor.",
+    "No Unity/VRChat/runtime performance test."
+  ],
+  "units": {
+    "system": "METRIC",
+    "scale_length_m": 1.0,
+    "length_unit": "METERS"
+  },
+  "objects": {
+    "EMPTY": 1,
+    "MESH": 300,
+    "CURVE": 1107,
+    "LIGHT": 5,
+    "CAMERA": 2
+  },
+  "linked_libraries": [],
+  "linked_objects": [],
+  "render": {
+    "engine": "CYCLES",
+    "resolution": [
+      1600,
+      1000
+    ],
+    "percentage": 100,
+    "samples": 128
+  },
+  "images": [
+    {
+      "name": "mud_forest_diff_1k.jpg",
+      "packed": true,
+      "path": "//assets/polyhaven/mud_forest_diff_1k.jpg",
+      "relative": true,
+      "external_file_exists": true,
+      "size": [
+        1024,
+        1024
+      ],
+      "has_data": true
+    },
+    {
+      "name": "mud_forest_nor_gl_1k.jpg",
+      "packed": true,
+      "path": "//assets/polyhaven/mud_forest_nor_gl_1k.jpg",
+      "relative": true,
+      "external_file_exists": true,
+      "size": [
+        1024,
+        1024
+      ],
+      "has_data": true
+    },
+    {
+      "name": "mud_forest_rough_1k.jpg",
+      "packed": true,
+      "path": "//assets/polyhaven/mud_forest_rough_1k.jpg",
+      "relative": true,
+      "external_file_exists": true,
+      "size": [
+        1024,
+        1024
+      ],
+      "has_data": true
+    },
+    {
+      "name": "single_root_diff",
+      "packed": true,
+      "path": "//assets/polyhaven/textures/single_root_diff_1k.jpg",
+      "relative": true,
+      "external_file_exists": true,
+      "size": [
+        1024,
+        1024
+      ],
+      "has_data": true
+    },
+    {
+      "name": "single_root_nor_gl",
+      "packed": true,
+      "path": "//assets/polyhaven/textures/single_root_nor_gl_1k.jpg",
+      "relative": true,
+      "external_file_exists": true,
+      "size": [
+        1024,
+        1024
+      ],
+      "has_data": true
+    },
+    {
+      "name": "single_root_rough",
+      "packed": true,
+      "path": "//assets/polyhaven/textures/single_root_arm_1k.jpg",
+      "relative": true,
+      "external_file_exists": true,
+      "size": [
+        1024,
+        1024
+      ],
+      "has_data": true
+    }
+  ],
+  "collections": [
+    {
+      "name": "00_README_AND_CONTROLS",
+      "objects": 1,
+      "hide_render": false
+    },
+    {
+      "name": "01_GIANT_TREE",
+      "objects": 31,
+      "hide_render": false
+    },
+    {
+      "name": "02_SHELTER_ARCHES",
+      "objects": 6,
+      "hide_render": false
+    },
+    {
+      "name": "03_NEST_FLOOR_AND_PATHS",
+      "objects": 41,
+      "hide_render": false
+    },
+    {
+      "name": "04_LEAF_BEDS",
+      "objects": 174,
+      "hide_render": false
+    },
+    {
+      "name": "05_SILVER_SLIME",
+      "objects": 120,
+      "hide_render": false
+    },
+    {
+      "name": "06_DAMP_JUNGLE",
+      "objects": 869,
+      "hide_render": false
+    },
+    {
+      "name": "07_SWAMP_OCEAN",
+      "objects": 1,
+      "hide_render": false
+    },
+    {
+      "name": "08_RAIN_AND_RIPPLES",
+      "objects": 110,
+      "hide_render": false
+    },
+    {
+      "name": "09_MIST",
+      "objects": 1,
+      "hide_render": false
+    },
+    {
+      "name": "10_LIGHTING_TOGGLE",
+      "objects": 5,
+      "hide_render": false
+    },
+    {
+      "name": "11_CAMERAS",
+      "objects": 2,
+      "hide_render": false
+    },
+    {
+      "name": "12_CC0_ROOT_DETAILS",
+      "objects": 4,
+      "hide_render": false
+    },
+    {
+      "name": "90_LAYOUT_GUIDES_NOT_RENDERED",
+      "objects": 50,
+      "hide_render": true
+    }
+  ],
+  "lighting": {
+    "objects": [
+      {
+        "name": "SKY | overcast lagoon key",
+        "rgb": [
+          0.6000000238418579,
+          0.7799999713897705,
+          1.0
+        ],
+        "collections": [
+          "10_LIGHTING_TOGGLE"
+        ]
+      },
+      {
+        "name": "SKY | blue canopy rim",
+        "rgb": [
+          0.3400000035762787,
+          0.5799999833106995,
+          1.0
+        ],
+        "collections": [
+          "10_LIGHTING_TOGGLE"
+        ]
+      },
+      {
+        "name": "SKY | reflected water fill",
+        "rgb": [
+          0.44999998807907104,
+          0.7300000190734863,
+          0.9399999976158142
+        ],
+        "collections": [
+          "10_LIGHTING_TOGGLE"
+        ]
+      },
+      {
+        "name": "SKY | diffuse nest bounce",
+        "rgb": [
+          0.4000000059604645,
+          0.6899999976158142,
+          0.8500000238418579
+        ],
+        "collections": [
+          "10_LIGHTING_TOGGLE"
+        ]
+      },
+      {
+        "name": "SKY | crown top",
+        "rgb": [
+          0.5600000023841858,
+          0.7099999785423279,
+          0.9100000262260437
+        ],
+        "collections": [
+          "10_LIGHTING_TOGGLE"
+        ]
+      }
+    ],
+    "states": {
+      "1.0": {
+        "energies": [
+          23000.0,
+          28000.0,
+          5500.0,
+          850.0,
+          30000.0
+        ],
+        "world_background_strengths": [
+          0.3199999928474426
+        ]
+      },
+      "0.0": {
+        "energies": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "world_background_strengths": [
+          0.0
+        ]
+      }
+    }
+  },
+  "rain_toggle": {
+    "1.0": {
+      "objects": 110,
+      "hidden_for_render": 0,
+      "hidden_for_viewport": 0
+    },
+    "0.0": {
+      "objects": 110,
+      "hidden_for_render": 110,
+      "hidden_for_viewport": 110
+    }
+  },
+  "intentional_wet_floor_objects": [
+    "SLIME | thick ground flow 00",
+    "SLIME | thick ground flow 01",
+    "SLIME | thick ground flow 02",
+    "SLIME | thick ground flow 03",
+    "SLIME | pooled toe 00",
+    "SLIME | pooled toe 01",
+    "SLIME | pooled toe 02",
+    "SLIME | pooled toe 03",
+    "SLIME | pooled toe 04"
+  ],
+  "evaluated_obstacle_geometry": {
+    "vertices": 514868,
+    "polygons": 566822,
+    "objects": 1195
+  },
+  "cameras": [
+    {
+      "name": "CAMERA | Wide shoreline / whole giant tree",
+      "position_m": [
+        -51.0,
+        -72.0,
+        28.0
+      ],
+      "lens_mm": 32.0,
+      "floor_beneath": null,
+      "height_above_actual_floor_m": null,
+      "claimed_eye_height_m": null,
+      "claimed_approach_surface_z_m": null
+    },
+    {
+      "name": "CAMERA | Eye level / 1.65m above approach",
+      "position_m": [
+        -1.0,
+        -13.0,
+        2.6206579208374023
+      ],
+      "lens_mm": 22.0,
+      "floor_beneath": {
+        "z": 0.9706580638885498,
+        "normal_z": 0.9998520612716675,
+        "object": "PATH 01 Shore arrival | landing 02"
+      },
+      "height_above_actual_floor_m": 1.6499998569488525,
+      "claimed_eye_height_m": 1.65,
+      "claimed_approach_surface_z_m": 0.9706578254699707
+    }
+  ],
+  "routes": [
+    {
+      "name": "ROUTE GUIDE | 01 Shore arrival",
+      "intended_width_m": 2.6,
+      "tested_inner_width_m": 2.0,
+      "upright_height_m": 2.0,
+      "longitudinal_spacing_m": 0.3,
+      "lateral_spacing_m": 0.2,
+      "sample_count": 836,
+      "missing_floor": [],
+      "submerged_floor": [],
+      "obstructions": [],
+      "inside_solid": [],
+      "centerline": [
+        {
+          "xy": [
+            -2.0,
+            -17.0
+          ],
+          "floor_z": 0.352
+        },
+        {
+          "xy": [
+            -1.928,
+            -16.712
+          ],
+          "floor_z": 0.358
+        },
+        {
+          "xy": [
+            -1.856,
+            -16.424
+          ],
+          "floor_z": 0.361
+        },
+        {
+          "xy": [
+            -1.784,
+            -16.137
+          ],
+          "floor_z": 0.408
+        },
+        {
+          "xy": [
+            -1.712,
+            -15.849
+          ],
+          "floor_z": 0.454
+        },
+        {
+          "xy": [
+            -1.64,
+            -15.562
+          ],
+          "floor_z": 0.649
+        },
+        {
+          "xy": [
+            -1.569,
+            -15.274
+          ],
+          "floor_z": 0.643
+        },
+        {
+          "xy": [
+            -1.497,
+            -14.987
+          ],
+          "floor_z": 0.639
+        },
+        {
+          "xy": [
+            -1.425,
+            -14.699
+          ],
+          "floor_z": 0.634
+        },
+        {
+          "xy": [
+            -1.353,
+            -14.411
+          ],
+          "floor_z": 0.677
+        },
+        {
+          "xy": [
+            -1.281,
+            -14.123
+          ],
+          "floor_z": 0.719
+        },
+        {
+          "xy": [
+            -1.209,
+            -13.835
+          ],
+          "floor_z": 0.76
+        },
+        {
+          "xy": [
+            -1.136,
+            -13.546
+          ],
+          "floor_z": 0.799
+        },
+        {
+          "xy": [
+            -1.064,
+            -13.257
+          ],
+          "floor_z": 0.971
+        },
+        {
+          "xy": [
+            -0.992,
+            -12.968
+          ],
+          "floor_z": 0.971
+        },
+        {
+          "xy": [
+            -0.917,
+            -12.679
+          ],
+          "floor_z": 0.968
+        },
+        {
+          "xy": [
+            -0.838,
+            -12.392
+          ],
+          "floor_z": 0.935
+        },
+        {
+          "xy": [
+            -0.755,
+            -12.105
+          ],
+          "floor_z": 0.964
+        },
+        {
+          "xy": [
+            -0.67,
+            -11.819
+          ],
+          "floor_z": 0.993
+        },
+        {
+          "xy": [
+            -0.583,
+            -11.533
+          ],
+          "floor_z": 1.02
+        },
+        {
+          "xy": [
+            -0.496,
+            -11.247
+          ],
+          "floor_z": 1.178
+        },
+        {
+          "xy": [
+            -0.412,
+            -10.96
+          ],
+          "floor_z": 1.17
+        },
+        {
+          "xy": [
+            -0.331,
+            -10.672
+          ],
+          "floor_z": 1.163
+        },
+        {
+          "xy": [
+            -0.256,
+            -10.383
+          ],
+          "floor_z": 1.113
+        },
+        {
+          "xy": [
+            -0.187,
+            -10.091
+          ],
+          "floor_z": 1.132
+        },
+        {
+          "xy": [
+            -0.126,
+            -9.798
+          ],
+          "floor_z": 1.15
+        },
+        {
+          "xy": [
+            -0.073,
+            -9.503
+          ],
+          "floor_z": 1.166
+        },
+        {
+          "xy": [
+            -0.027,
+            -9.207
+          ],
+          "floor_z": 1.288
+        },
+        {
+          "xy": [
+            0.01,
+            -8.909
+          ],
+          "floor_z": 1.291
+        },
+        {
+          "xy": [
+            0.039,
+            -8.611
+          ],
+          "floor_z": 1.287
+        },
+        {
+          "xy": [
+            0.057,
+            -8.312
+          ],
+          "floor_z": 1.209
+        },
+        {
+          "xy": [
+            0.066,
+            -8.012
+          ],
+          "floor_z": 1.211
+        },
+        {
+          "xy": [
+            0.065,
+            -7.712
+          ],
+          "floor_z": 1.213
+        },
+        {
+          "xy": [
+            0.056,
+            -7.412
+          ],
+          "floor_z": 1.301
+        },
+        {
+          "xy": [
+            0.041,
+            -7.112
+          ],
+          "floor_z": 1.301
+        },
+        {
+          "xy": [
+            0.024,
+            -6.813
+          ],
+          "floor_z": 1.306
+        },
+        {
+          "xy": [
+            0.006,
+            -6.513
+          ],
+          "floor_z": 1.227
+        },
+        {
+          "xy": [
+            -0.009,
+            -6.214
+          ],
+          "floor_z": 1.2
+        },
+        {
+          "xy": [
+            -0.018,
+            -5.914
+          ],
+          "floor_z": 1.196
+        },
+        {
+          "xy": [
+            -0.02,
+            -5.614
+          ],
+          "floor_z": 1.193
+        },
+        {
+          "xy": [
+            -0.014,
+            -5.314
+          ],
+          "floor_z": 1.275
+        },
+        {
+          "xy": [
+            -0.001,
+            -5.014
+          ],
+          "floor_z": 1.282
+        },
+        {
+          "xy": [
+            0.02,
+            -4.715
+          ],
+          "floor_z": 1.287
+        },
+        {
+          "xy": [
+            0.044,
+            -4.416
+          ],
+          "floor_z": 1.191
+        },
+        {
+          "xy": [
+            0.072,
+            -4.117
+          ],
+          "floor_z": 1.192
+        },
+        {
+          "xy": [
+            0.105,
+            -3.819
+          ],
+          "floor_z": 1.193
+        },
+        {
+          "xy": [
+            0.141,
+            -3.521
+          ],
+          "floor_z": 1.194
+        },
+        {
+          "xy": [
+            0.181,
+            -3.224
+          ],
+          "floor_z": 1.305
+        },
+        {
+          "xy": [
+            0.224,
+            -2.927
+          ],
+          "floor_z": 1.304
+        },
+        {
+          "xy": [
+            0.268,
+            -2.63
+          ],
+          "floor_z": 1.304
+        },
+        {
+          "xy": [
+            0.313,
+            -2.334
+          ],
+          "floor_z": 1.214
+        },
+        {
+          "xy": [
+            0.357,
+            -2.037
+          ],
+          "floor_z": 1.216
+        },
+        {
+          "xy": [
+            0.4,
+            -1.74
+          ],
+          "floor_z": 1.318
+        },
+        {
+          "xy": [
+            0.442,
+            -1.443
+          ],
+          "floor_z": 1.31
+        },
+        {
+          "xy": [
+            0.481,
+            -1.146
+          ],
+          "floor_z": 1.305
+        },
+        {
+          "xy": [
+            0.519,
+            -0.848
+          ],
+          "floor_z": 1.303
+        },
+        {
+          "xy": [
+            0.559,
+            -0.551
+          ],
+          "floor_z": 1.271
+        },
+        {
+          "xy": [
+            0.601,
+            -0.254
+          ],
+          "floor_z": 1.234
+        },
+        {
+          "xy": [
+            0.644,
+            0.043
+          ],
+          "floor_z": 1.236
+        },
+        {
+          "xy": [
+            0.688,
+            0.34
+          ],
+          "floor_z": 1.237
+        },
+        {
+          "xy": [
+            0.733,
+            0.637
+          ],
+          "floor_z": 1.316
+        },
+        {
+          "xy": [
+            0.777,
+            0.933
+          ],
+          "floor_z": 1.321
+        },
+        {
+          "xy": [
+            0.82,
+            1.23
+          ],
+          "floor_z": 1.325
+        },
+        {
+          "xy": [
+            0.86,
+            1.528
+          ],
+          "floor_z": 1.295
+        },
+        {
+          "xy": [
+            0.896,
+            1.825
+          ],
+          "floor_z": 1.245
+        },
+        {
+          "xy": [
+            0.928,
+            2.124
+          ],
+          "floor_z": 1.248
+        },
+        {
+          "xy": [
+            0.957,
+            2.422
+          ],
+          "floor_z": 1.237
+        },
+        {
+          "xy": [
+            0.981,
+            2.721
+          ],
+          "floor_z": 1.29
+        },
+        {
+          "xy": [
+            1.001,
+            3.021
+          ],
+          "floor_z": 1.294
+        },
+        {
+          "xy": [
+            1.015,
+            3.32
+          ],
+          "floor_z": 1.297
+        },
+        {
+          "xy": [
+            1.021,
+            3.62
+          ],
+          "floor_z": 1.208
+        },
+        {
+          "xy": [
+            1.02,
+            3.92
+          ],
+          "floor_z": 1.299
+        },
+        {
+          "xy": [
+            1.013,
+            4.22
+          ],
+          "floor_z": 1.292
+        },
+        {
+          "xy": [
+            1.006,
+            4.52
+          ],
+          "floor_z": 1.287
+        },
+        {
+          "xy": [
+            1.001,
+            4.82
+          ],
+          "floor_z": 1.281
+        },
+        {
+          "xy": [
+            1.0,
+            5.0
+          ],
+          "floor_z": 1.281
+        }
+      ],
+      "min_clearance_m": 8.685,
+      "obstruction_counts": {},
+      "inside_solid_counts": {},
+      "pass_sampled_2m_corridor": true
+    },
+    {
+      "name": "ROUTE GUIDE | 02 Lagoon side",
+      "intended_width_m": 2.4,
+      "tested_inner_width_m": 2.0,
+      "upright_height_m": 2.0,
+      "longitudinal_spacing_m": 0.3,
+      "lateral_spacing_m": 0.2,
+      "sample_count": 616,
+      "missing_floor": [],
+      "submerged_floor": [],
+      "obstructions": [],
+      "inside_solid": [],
+      "centerline": [
+        {
+          "xy": [
+            0.2,
+            -1.5
+          ],
+          "floor_z": 1.31
+        },
+        {
+          "xy": [
+            -0.1,
+            -1.5
+          ],
+          "floor_z": 1.308
+        },
+        {
+          "xy": [
+            -0.4,
+            -1.5
+          ],
+          "floor_z": 1.301
+        },
+        {
+          "xy": [
+            -0.7,
+            -1.5
+          ],
+          "floor_z": 1.294
+        },
+        {
+          "xy": [
+            -1.0,
+            -1.5
+          ],
+          "floor_z": 1.258
+        },
+        {
+          "xy": [
+            -1.3,
+            -1.5
+          ],
+          "floor_z": 1.253
+        },
+        {
+          "xy": [
+            -1.6,
+            -1.5
+          ],
+          "floor_z": 1.254
+        },
+        {
+          "xy": [
+            -1.9,
+            -1.5
+          ],
+          "floor_z": 1.255
+        },
+        {
+          "xy": [
+            -2.2,
+            -1.5
+          ],
+          "floor_z": 1.257
+        },
+        {
+          "xy": [
+            -2.5,
+            -1.5
+          ],
+          "floor_z": 1.26
+        },
+        {
+          "xy": [
+            -2.8,
+            -1.5
+          ],
+          "floor_z": 1.143
+        },
+        {
+          "xy": [
+            -3.099,
+            -1.5
+          ],
+          "floor_z": 1.248
+        },
+        {
+          "xy": [
+            -3.399,
+            -1.5
+          ],
+          "floor_z": 1.248
+        },
+        {
+          "xy": [
+            -3.699,
+            -1.5
+          ],
+          "floor_z": 1.247
+        },
+        {
+          "xy": [
+            -3.999,
+            -1.5
+          ],
+          "floor_z": 1.245
+        },
+        {
+          "xy": [
+            -4.299,
+            -1.501
+          ],
+          "floor_z": 1.243
+        },
+        {
+          "xy": [
+            -4.599,
+            -1.505
+          ],
+          "floor_z": 1.241
+        },
+        {
+          "xy": [
+            -4.899,
+            -1.51
+          ],
+          "floor_z": 1.239
+        },
+        {
+          "xy": [
+            -5.199,
+            -1.517
+          ],
+          "floor_z": 1.264
+        },
+        {
+          "xy": [
+            -5.499,
+            -1.524
+          ],
+          "floor_z": 1.268
+        },
+        {
+          "xy": [
+            -5.799,
+            -1.532
+          ],
+          "floor_z": 1.27
+        },
+        {
+          "xy": [
+            -6.099,
+            -1.538
+          ],
+          "floor_z": 1.271
+        },
+        {
+          "xy": [
+            -6.399,
+            -1.542
+          ],
+          "floor_z": 1.273
+        },
+        {
+          "xy": [
+            -6.699,
+            -1.543
+          ],
+          "floor_z": 1.278
+        },
+        {
+          "xy": [
+            -6.999,
+            -1.54
+          ],
+          "floor_z": 1.283
+        },
+        {
+          "xy": [
+            -7.298,
+            -1.533
+          ],
+          "floor_z": 1.354
+        },
+        {
+          "xy": [
+            -7.598,
+            -1.521
+          ],
+          "floor_z": 1.349
+        },
+        {
+          "xy": [
+            -7.898,
+            -1.506
+          ],
+          "floor_z": 1.283
+        },
+        {
+          "xy": [
+            -8.197,
+            -1.486
+          ],
+          "floor_z": 1.283
+        },
+        {
+          "xy": [
+            -8.496,
+            -1.46
+          ],
+          "floor_z": 1.283
+        },
+        {
+          "xy": [
+            -8.794,
+            -1.429
+          ],
+          "floor_z": 1.284
+        },
+        {
+          "xy": [
+            -9.092,
+            -1.391
+          ],
+          "floor_z": 1.21
+        },
+        {
+          "xy": [
+            -9.389,
+            -1.348
+          ],
+          "floor_z": 1.22
+        },
+        {
+          "xy": [
+            -9.685,
+            -1.302
+          ],
+          "floor_z": 1.223
+        },
+        {
+          "xy": [
+            -9.981,
+            -1.254
+          ],
+          "floor_z": 1.226
+        },
+        {
+          "xy": [
+            -10.277,
+            -1.205
+          ],
+          "floor_z": 1.228
+        },
+        {
+          "xy": [
+            -10.573,
+            -1.158
+          ],
+          "floor_z": 1.229
+        },
+        {
+          "xy": [
+            -10.869,
+            -1.115
+          ],
+          "floor_z": 1.228
+        },
+        {
+          "xy": [
+            -11.166,
+            -1.077
+          ],
+          "floor_z": 1.112
+        },
+        {
+          "xy": [
+            -11.463,
+            -1.044
+          ],
+          "floor_z": 1.11
+        },
+        {
+          "xy": [
+            -11.761,
+            -1.017
+          ],
+          "floor_z": 1.109
+        },
+        {
+          "xy": [
+            -12.058,
+            -0.997
+          ],
+          "floor_z": 1.109
+        },
+        {
+          "xy": [
+            -12.356,
+            -0.981
+          ],
+          "floor_z": 1.107
+        },
+        {
+          "xy": [
+            -12.653,
+            -0.968
+          ],
+          "floor_z": 1.101
+        },
+        {
+          "xy": [
+            -12.95,
+            -0.961
+          ],
+          "floor_z": 1.081
+        },
+        {
+          "xy": [
+            -13.246,
+            -0.957
+          ],
+          "floor_z": 0.827
+        },
+        {
+          "xy": [
+            -13.542,
+            -0.957
+          ],
+          "floor_z": 0.779
+        },
+        {
+          "xy": [
+            -13.838,
+            -0.96
+          ],
+          "floor_z": 0.757
+        },
+        {
+          "xy": [
+            -14.132,
+            -0.966
+          ],
+          "floor_z": 0.756
+        },
+        {
+          "xy": [
+            -14.427,
+            -0.973
+          ],
+          "floor_z": 0.754
+        },
+        {
+          "xy": [
+            -14.721,
+            -0.981
+          ],
+          "floor_z": 0.752
+        },
+        {
+          "xy": [
+            -15.016,
+            -0.988
+          ],
+          "floor_z": 0.748
+        },
+        {
+          "xy": [
+            -15.311,
+            -0.994
+          ],
+          "floor_z": 0.643
+        },
+        {
+          "xy": [
+            -15.606,
+            -0.998
+          ],
+          "floor_z": 0.445
+        },
+        {
+          "xy": [
+            -15.901,
+            -1.0
+          ],
+          "floor_z": 0.441
+        },
+        {
+          "xy": [
+            -16.0,
+            -1.0
+          ],
+          "floor_z": 0.44
+        }
+      ],
+      "min_clearance_m": 4.09,
+      "obstruction_counts": {},
+      "inside_solid_counts": {},
+      "pass_sampled_2m_corridor": true
+    },
+    {
+      "name": "ROUTE GUIDE | 03 Jungle side",
+      "intended_width_m": 2.4,
+      "tested_inner_width_m": 2.0,
+      "upright_height_m": 2.0,
+      "longitudinal_spacing_m": 0.3,
+      "lateral_spacing_m": 0.2,
+      "sample_count": 627,
+      "missing_floor": [],
+      "submerged_floor": [],
+      "obstructions": [],
+      "inside_solid": [],
+      "centerline": [
+        {
+          "xy": [
+            1.0,
+            1.0
+          ],
+          "floor_z": 1.32
+        },
+        {
+          "xy": [
+            1.3,
+            0.997
+          ],
+          "floor_z": 1.317
+        },
+        {
+          "xy": [
+            1.6,
+            0.991
+          ],
+          "floor_z": 1.313
+        },
+        {
+          "xy": [
+            1.9,
+            0.98
+          ],
+          "floor_z": 1.341
+        },
+        {
+          "xy": [
+            2.199,
+            0.967
+          ],
+          "floor_z": 1.346
+        },
+        {
+          "xy": [
+            2.499,
+            0.952
+          ],
+          "floor_z": 1.349
+        },
+        {
+          "xy": [
+            2.799,
+            0.937
+          ],
+          "floor_z": 1.347
+        },
+        {
+          "xy": [
+            3.098,
+            0.925
+          ],
+          "floor_z": 1.344
+        },
+        {
+          "xy": [
+            3.398,
+            0.917
+          ],
+          "floor_z": 1.34
+        },
+        {
+          "xy": [
+            3.698,
+            0.916
+          ],
+          "floor_z": 1.314
+        },
+        {
+          "xy": [
+            3.998,
+            0.922
+          ],
+          "floor_z": 1.273
+        },
+        {
+          "xy": [
+            4.298,
+            0.935
+          ],
+          "floor_z": 1.346
+        },
+        {
+          "xy": [
+            4.597,
+            0.958
+          ],
+          "floor_z": 1.351
+        },
+        {
+          "xy": [
+            4.895,
+            0.988
+          ],
+          "floor_z": 1.351
+        },
+        {
+          "xy": [
+            5.193,
+            1.025
+          ],
+          "floor_z": 1.35
+        },
+        {
+          "xy": [
+            5.49,
+            1.066
+          ],
+          "floor_z": 1.347
+        },
+        {
+          "xy": [
+            5.786,
+            1.113
+          ],
+          "floor_z": 1.343
+        },
+        {
+          "xy": [
+            6.082,
+            1.165
+          ],
+          "floor_z": 1.248
+        },
+        {
+          "xy": [
+            6.376,
+            1.223
+          ],
+          "floor_z": 1.337
+        },
+        {
+          "xy": [
+            6.669,
+            1.287
+          ],
+          "floor_z": 1.342
+        },
+        {
+          "xy": [
+            6.961,
+            1.359
+          ],
+          "floor_z": 1.338
+        },
+        {
+          "xy": [
+            7.25,
+            1.436
+          ],
+          "floor_z": 1.335
+        },
+        {
+          "xy": [
+            7.539,
+            1.519
+          ],
+          "floor_z": 1.331
+        },
+        {
+          "xy": [
+            7.825,
+            1.607
+          ],
+          "floor_z": 1.324
+        },
+        {
+          "xy": [
+            8.111,
+            1.699
+          ],
+          "floor_z": 1.217
+        },
+        {
+          "xy": [
+            8.395,
+            1.793
+          ],
+          "floor_z": 1.29
+        },
+        {
+          "xy": [
+            8.679,
+            1.889
+          ],
+          "floor_z": 1.294
+        },
+        {
+          "xy": [
+            8.963,
+            1.987
+          ],
+          "floor_z": 1.287
+        },
+        {
+          "xy": [
+            9.245,
+            2.088
+          ],
+          "floor_z": 1.28
+        },
+        {
+          "xy": [
+            9.524,
+            2.196
+          ],
+          "floor_z": 1.277
+        },
+        {
+          "xy": [
+            9.801,
+            2.31
+          ],
+          "floor_z": 1.207
+        },
+        {
+          "xy": [
+            10.075,
+            2.43
+          ],
+          "floor_z": 1.113
+        },
+        {
+          "xy": [
+            10.347,
+            2.557
+          ],
+          "floor_z": 1.132
+        },
+        {
+          "xy": [
+            10.616,
+            2.688
+          ],
+          "floor_z": 1.156
+        },
+        {
+          "xy": [
+            10.883,
+            2.823
+          ],
+          "floor_z": 1.151
+        },
+        {
+          "xy": [
+            11.149,
+            2.959
+          ],
+          "floor_z": 1.146
+        },
+        {
+          "xy": [
+            11.416,
+            3.094
+          ],
+          "floor_z": 1.143
+        },
+        {
+          "xy": [
+            11.683,
+            3.227
+          ],
+          "floor_z": 1.128
+        },
+        {
+          "xy": [
+            11.952,
+            3.357
+          ],
+          "floor_z": 0.944
+        },
+        {
+          "xy": [
+            12.223,
+            3.481
+          ],
+          "floor_z": 0.915
+        },
+        {
+          "xy": [
+            12.497,
+            3.6
+          ],
+          "floor_z": 0.92
+        },
+        {
+          "xy": [
+            12.773,
+            3.713
+          ],
+          "floor_z": 0.923
+        },
+        {
+          "xy": [
+            13.051,
+            3.819
+          ],
+          "floor_z": 0.928
+        },
+        {
+          "xy": [
+            13.33,
+            3.92
+          ],
+          "floor_z": 0.93
+        },
+        {
+          "xy": [
+            13.611,
+            4.018
+          ],
+          "floor_z": 0.928
+        },
+        {
+          "xy": [
+            13.893,
+            4.112
+          ],
+          "floor_z": 0.689
+        },
+        {
+          "xy": [
+            14.175,
+            4.202
+          ],
+          "floor_z": 0.643
+        },
+        {
+          "xy": [
+            14.459,
+            4.288
+          ],
+          "floor_z": 0.596
+        },
+        {
+          "xy": [
+            14.743,
+            4.37
+          ],
+          "floor_z": 0.56
+        },
+        {
+          "xy": [
+            15.028,
+            4.45
+          ],
+          "floor_z": 0.564
+        },
+        {
+          "xy": [
+            15.313,
+            4.528
+          ],
+          "floor_z": 0.562
+        },
+        {
+          "xy": [
+            15.598,
+            4.605
+          ],
+          "floor_z": 0.559
+        },
+        {
+          "xy": [
+            15.883,
+            4.682
+          ],
+          "floor_z": 0.551
+        },
+        {
+          "xy": [
+            16.167,
+            4.76
+          ],
+          "floor_z": 0.291
+        },
+        {
+          "xy": [
+            16.452,
+            4.84
+          ],
+          "floor_z": 0.242
+        },
+        {
+          "xy": [
+            16.736,
+            4.922
+          ],
+          "floor_z": 0.24
+        },
+        {
+          "xy": [
+            17.0,
+            5.0
+          ],
+          "floor_z": 0.243
+        }
+      ],
+      "min_clearance_m": 5.699,
+      "obstruction_counts": {},
+      "inside_solid_counts": {},
+      "pass_sampled_2m_corridor": true
+    }
+  ],
+  "geometry_bounds": {
+    "01_GIANT_TREE": {
+      "min_m": [
+        -31.179027557373047,
+        -11.042121887207031,
+        0.0915459394454956
+      ],
+      "max_m": [
+        32.0377311706543,
+        32.02132034301758,
+        44.26906204223633
+      ],
+      "extent_m": [
+        63.216758728027344,
+        43.06344223022461,
+        44.17751610279083
+      ]
+    },
+    "02_SHELTER_ARCHES": {
+      "min_m": [
+        -28.032747268676758,
+        -13.360330581665039,
+        -0.8102136254310608
+      ],
+      "max_m": [
+        22.073156356811523,
+        28.085817337036133,
+        15.455978393554688
+      ],
+      "extent_m": [
+        50.10590362548828,
+        41.44614791870117,
+        16.26619201898575
+      ]
+    },
+    "04_LEAF_BEDS": {
+      "min_m": [
+        -6.975363254547119,
+        -6.34999942779541,
+        1.0029501914978027
+      ],
+      "max_m": [
+        8.980177879333496,
+        8.402457237243652,
+        4.576155185699463
+      ],
+      "extent_m": [
+        15.955541133880615,
+        14.752456665039062,
+        3.57320499420166
+      ]
+    }
+  },
+  "hero_tree_including_crown": {
+    "min_m": [
+      -33.43035888671875,
+      -13.360330581665039,
+      -0.8102136254310608
+    ],
+    "max_m": [
+      37.5753173828125,
+      33.01848220825195,
+      46.791419982910156
+    ],
+    "extent_m": [
+      71.00567626953125,
+      46.37881278991699,
+      47.60163360834122
+    ],
+    "height_root_bottom_to_crown_top_m": 47.60163360834122,
+    "crown_top_above_nominal_water_zero_m": 46.791419982910156,
+    "highest_object": "CROWN | leaf patch 16",
+    "crown_mesh_count": 36,
+    "excludes": "Distant jungle, bed shelter leaves, lighting, rain, mist."
+  },
+  "warnings": [],
+  "input_unchanged_during_audit": true
+}

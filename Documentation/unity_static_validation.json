@@ -1,0 +1,14 @@
+{
+  "scope": "Static project files only; no Unity Editor execution",
+  "scene_records": 18,
+  "asset_meta_guids": 41,
+  "duplicate_guids": [],
+  "dangling_local_references": [],
+  "missing_external_guids": [],
+  "json_manifests_valid": true,
+  "python_sources_parse": true,
+  "unity_editor_run": false,
+  "csharp_compile_run": false,
+  "vrchat_sdk_build_run": false,
+  "passed": true
+}

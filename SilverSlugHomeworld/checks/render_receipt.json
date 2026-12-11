@@ -1,0 +1,25 @@
+{
+  "blender": "4.3.2",
+  "blend_sha256": "383f23e88a5a74f25e9c228e5f8cc26d7511f18aa9dfa409d479df55a0b6f40d",
+  "engine": "Cycles CPU",
+  "samples": 128,
+  "denoising": false,
+  "post_production": false,
+  "outputs": [
+    {
+      "file": "renders/SilverSlug_Wide.png",
+      "seconds": 166.55,
+      "bytes": 2409150,
+      "sha256": "9fb65254e30daaede2d885b29de689274b664ab0b6f321c3fe24825f558f8e0e",
+      "camera": "CAMERA | Wide shoreline / whole giant tree"
+    },
+    {
+      "file": "renders/SilverSlug_EyeLevel.png",
+      "seconds": 231.15,
+      "bytes": 2731757,
+      "sha256": "8c0d929f3233c43c1984d24d2028b2d112567f62ed1a8137bfc283b7b333971f",
+      "camera": "CAMERA | Eye level / 1.65m above approach"
+    }
+  ],
+  "input_blend_unchanged": true
+}

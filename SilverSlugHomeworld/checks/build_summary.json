@@ -1,0 +1,139 @@
+{
+  "blender": "4.3.2",
+  "scene": "Silver Slug | Rootwater Sanctuary",
+  "unit_scale_m": 1.0,
+  "objects": 1415,
+  "mesh_objects": 300,
+  "curve_objects": 1107,
+  "mesh_vertices": 282036,
+  "mesh_polygons": 336291,
+  "images": [
+    {
+      "name": "mud_forest_diff_1k.jpg",
+      "packed": true,
+      "filepath": "//assets/polyhaven/mud_forest_diff_1k.jpg"
+    },
+    {
+      "name": "mud_forest_nor_gl_1k.jpg",
+      "packed": true,
+      "filepath": "//assets/polyhaven/mud_forest_nor_gl_1k.jpg"
+    },
+    {
+      "name": "mud_forest_rough_1k.jpg",
+      "packed": true,
+      "filepath": "//assets/polyhaven/mud_forest_rough_1k.jpg"
+    },
+    {
+      "name": "single_root_diff",
+      "packed": true,
+      "filepath": "//assets/polyhaven/textures/single_root_diff_1k.jpg"
+    },
+    {
+      "name": "single_root_nor_gl",
+      "packed": true,
+      "filepath": "//assets/polyhaven/textures/single_root_nor_gl_1k.jpg"
+    },
+    {
+      "name": "single_root_rough",
+      "packed": true,
+      "filepath": "//assets/polyhaven/textures/single_root_arm_1k.jpg"
+    }
+  ],
+  "leaf_beds": 3,
+  "route_specs": {
+    "01 Shore arrival": {
+      "points": [
+        [
+          -2,
+          -17
+        ],
+        [
+          -1,
+          -13
+        ],
+        [
+          0,
+          -9
+        ],
+        [
+          0,
+          -5
+        ],
+        [
+          0.5,
+          -1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "width": 2.6
+    },
+    "02 Lagoon side": {
+      "points": [
+        [
+          0.2,
+          -1.5
+        ],
+        [
+          -4,
+          -1.5
+        ],
+        [
+          -8,
+          -1.5
+        ],
+        [
+          -12,
+          -1
+        ],
+        [
+          -16,
+          -1
+        ]
+      ],
+      "width": 2.4
+    },
+    "03 Jungle side": {
+      "points": [
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          13,
+          3.8
+        ],
+        [
+          17,
+          5
+        ]
+      ],
+      "width": 2.4
+    }
+  },
+  "eye_height_above_surface_m": 1.65,
+  "render_resolution": [
+    1600,
+    1000
+  ],
+  "render_engine": "CYCLES",
+  "notes": [
+    "Static rain geometry; not a simulation.",
+    "Route widths are design guides until separately checked.",
+    "No Unity or VRChat testing."
+  ]
+}

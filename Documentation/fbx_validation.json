@@ -1,0 +1,129 @@
+{
+  "test": "Blender reimport of shipped Unity FBX",
+  "blender_version": "4.3.2",
+  "unity_editor_tested": false,
+  "vrchat_client_tested": false,
+  "file_sha256": "bc7e01663be29fcf2759bfa16947aa7ea22f54bf69b5b5bc762c3596c8acb530",
+  "mesh_count": 1,
+  "armature_count": 1,
+  "errors": [],
+  "meshes": [
+    {
+      "name": "NovaFace",
+      "vertices": 34778,
+      "triangles": 66434,
+      "materials": [
+        "Nova_ToonAtlas"
+      ],
+      "uv_layers": 1,
+      "max_bone_influences": 3,
+      "non_normalized_vertices": 0,
+      "non_finite_vertices": 0,
+      "zero_area_triangles": 0,
+      "zero_area_uv_triangles": 0,
+      "shapes": {
+        "BlinkLeft": {
+          "changed_vertices": 1323,
+          "max_delta_m": 0.024412343367011907
+        },
+        "BlinkRight": {
+          "changed_vertices": 1323,
+          "max_delta_m": 0.024412343367011907
+        },
+        "Blink": {
+          "changed_vertices": 2646,
+          "max_delta_m": 0.024412342491507023
+        },
+        "vrc.v_sil": {
+          "changed_vertices": 0,
+          "max_delta_m": 0.0
+        },
+        "vrc.v_pp": {
+          "changed_vertices": 356,
+          "max_delta_m": 0.003064177543022394
+        },
+        "vrc.v_ff": {
+          "changed_vertices": 344,
+          "max_delta_m": 0.0017932864496773787
+        },
+        "vrc.v_th": {
+          "changed_vertices": 357,
+          "max_delta_m": 0.005451488770983635
+        },
+        "vrc.v_dd": {
+          "changed_vertices": 357,
+          "max_delta_m": 0.008442398856097036
+        },
+        "vrc.v_kk": {
+          "changed_vertices": 357,
+          "max_delta_m": 0.015070541273157215
+        },
+        "vrc.v_ch": {
+          "changed_vertices": 357,
+          "max_delta_m": 0.01218585054332487
+        },
+        "vrc.v_ss": {
+          "changed_vertices": 356,
+          "max_delta_m": 0.004128989177320607
+        },
+        "vrc.v_nn": {
+          "changed_vertices": 357,
+          "max_delta_m": 0.0062159903758503545
+        },
+        "vrc.v_rr": {
+          "changed_vertices": 357,
+          "max_delta_m": 0.01218585054332487
+        },
+        "vrc.v_aa": {
+          "changed_vertices": 357,
+          "max_delta_m": 0.026614613286497328
+        },
+        "vrc.v_e": {
+          "changed_vertices": 357,
+          "max_delta_m": 0.01218585054332487
+        },
+        "vrc.v_ih": {
+          "changed_vertices": 357,
+          "max_delta_m": 0.010664504735734248
+        },
+        "vrc.v_oh": {
+          "changed_vertices": 357,
+          "max_delta_m": 0.023828202876761077
+        },
+        "vrc.v_ou": {
+          "changed_vertices": 357,
+          "max_delta_m": 0.015070541273157215
+        },
+        "Smile": {
+          "changed_vertices": 671,
+          "max_delta_m": 0.006180581439051472
+        }
+      }
+    }
+  ],
+  "bone_count": 63,
+  "missing_bones": [],
+  "atlas_images": [
+    {
+      "name": "Nova_Palette.png",
+      "size": [
+        256,
+        256
+      ],
+      "resolved": true
+    }
+  ],
+  "bounds_min": [
+    -0.8150535225868225,
+    -0.16499972343444824,
+    0.022068198770284653
+  ],
+  "bounds_max": [
+    0.8150535225868225,
+    0.2937682569026947,
+    1.7909998893737793
+  ],
+  "height_m": 1.7689316906034946,
+  "triangles": 66434,
+  "passed": true
+}
